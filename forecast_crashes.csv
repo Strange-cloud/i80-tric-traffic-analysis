@@ -1,0 +1,9 @@
+Year,Expected,Low80,High80,WithWidening,WLow80,WHigh80,Model
+2025,8.8,5,14,8.8,5,14,Poisson ~ year
+2026,9.4,5,15,9.4,5,15,Poisson ~ year
+2027,10.0,5,16,10.0,5,16,Poisson ~ year
+2028,10.7,6,17,10.7,6,17,Poisson ~ year
+2029,11.3,6,19,11.3,6,19,Poisson ~ year
+2030,12.1,6,20,12.1,6,20,Poisson ~ year
+2031,12.9,7,22,12.9,7,22,Poisson ~ year
+2032,13.7,7,24,13.3,7,23,Poisson ~ year

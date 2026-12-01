@@ -1,0 +1,19 @@
+# Backups and scratch work
+*_backup_*.py
+*_backup*.csv
+I80_TRIC_before_*.twbx
+scratch_*.py
+peek*.py
+map_points_original.csv
+
+# Generated or downloaded (rebuilt by the scripts)
+map_points.csv
+fars_raw/
+build_tmp/
+unz/
+__pycache__/
+*.log
+
+# Personal working notes and Tableau autosaves
+TABLEAU_DESIGN_MANUAL.md
+~*.twbr
